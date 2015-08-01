@@ -1,1 +1,1 @@
-Welcome to the fourchette wiki!
+Welcome to the [Boogles](http://google.com![jk" onmousover="javascript:alert(document.cookie);"](https://www.google.co.uk/images/srpr/logo11w.png)) wiki!
